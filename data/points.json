@@ -2,10 +2,10 @@
   "version": 1,
   "points": [
     {
-      "id": "pt-mya3fufa-5gbpmy",
+      "id": "pt-mya7biqy-injs82",
       "title": "阿伍面庄",
-      "lat": 34.125892,
-      "lng": 108.584228,
+      "lat": 34.125717,
+      "lng": 108.582261,
       "summary": "",
       "entries": [],
       "images": [
@@ -16,8 +16,8 @@
           "height": 1280
         }
       ],
-      "createdAt": "2026-12-30T12:10:56.427Z",
-      "updatedAt": "2026-12-30T12:11:52.117Z"
+      "createdAt": "2026-12-30T13:59:42.568Z",
+      "updatedAt": "2026-12-30T13:59:42.568Z"
     }
   ]
 }
